@@ -1,4 +1,11 @@
-# Flōw — V5.0.3
+# Flōw — V5.0.5
+
+![Statut : Application publiée, validation cloud à poursuivre](https://img.shields.io/badge/Statut-Application%20publi%C3%A9e%2C%20validation%20cloud%20%C3%A0%20poursuivre-596780)
+![Contribution : à préciser](https://img.shields.io/badge/Contribution-%C3%A0%20pr%C3%A9ciser-a78bfa)
+
+Suivi de finances personnelles local avec sauvegardes et synchronisation Firebase optionnelle. Les données, les services cloud et les règles de production demandent des vérifications séparées.
+
+[Contribution humaine et assistance IA](AI_USAGE.md) · [Portfolio](https://itssoren.github.io/)
 
 Une application de finances personnelles locale, avec synchronisation Firebase facultative. Le dépôt reste nommé **Flow** ; le nom affiché est **Flōw**.
 
